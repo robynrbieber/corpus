@@ -16,8 +16,9 @@ tags:
   - corpus
   - identifiers
 links:
-  - [[32-corpus_schema.md]]
-  - [[32-corpus_templates.md]]
+  - "[[32-corpus_registry]]"
+  - "[[06-corpus_schema]]"
+  - "[[06-corpus_workflow]]"
 imgs: []
 created: 2025-01-27
 modified: 2025-01-27

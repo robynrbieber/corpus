@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Index/00-09-System/05-CMOS_17.md",
+                "file": "Index/00-09-System/06-Rules/06-corpus_workflow.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "05-CMOS_17"
+              "title": "06-corpus_workflow"
             }
           }
         ]
@@ -189,6 +189,12 @@
   },
   "active": "cc124d4f3ba7f5e8",
   "lastOpenFiles": [
+    "Index/00-09-System/06-Rules/06-corpus_registry.md",
+    "Index/00-09-System/06-Rules/06-bibtex_workflow.md",
+    "Index/30-39-Resources/34-Research_Logs/34-Research_Log_Template.md",
+    "Index/30-39-Resources/34-BibTeX/README.md",
+    "Index/00-09-System/06-BibTeX_Workflow.md",
+    "Index/00-09-System/05-CMOS_17.md",
     "Index/00-09-System/00-Start_Here.md",
     "Index/00-09-System/03-Templates/TPL_Place_CRM.md",
     "Index/00-09-System/03-Templates/TPL_Person_CRM.md",
@@ -197,7 +203,6 @@
     "Index/00-09-System/03-Templates/03-Minter_Setup.md",
     "please push.md",
     "Index/00-09-System/03-Templates/image/TPL_BibTeX",
-    "Index/00-09-System/06-Rules/06-corpus_registry.md",
     "Index/00-09-System/09-Registry/09.01-Counters.md",
     "Index/00-09-System/07-Scripts/07-BibTeX_Generator.md",
     "Index/00-09-System/06-Rules/06-datalog.md",
@@ -205,22 +210,17 @@
     "Index/00-09-System/06-Rules/06-minter_and_registry.md",
     "Index/00-09-System/06-Rules/06-corpus_workflow.md",
     "Index/00-09-System/06-Rules/06-corpus_templates.md",
-    "Index/00-09-System/06-Rules/06-bibtex_workflow.md",
     "Index/00-09-System/06-Rules/06-corpus_schema.md",
     "Index/00-09-System/03-Templates/image",
     "Index/00-09-System/03-Templates/TPL_BibTeX.md",
     "Index/00-09-System/04-Vocabularies/04.02-Place_Types",
     "Index/00-09-System/04-Vocabularies/04.03-Event_Types",
     "Index/00-09-System/04-Vocabularies/04.01-Record_Types",
-    "Index/30-39-Resources/34-BibTeX/README.md",
     "Index/30-39-Resources/32-Entities/32.03-Objects",
     "Index/30-39-Resources/33-Relations/33.02-Sheets",
     "Index/30-39-Resources/32-Entities/32.02-Places",
     "Index/30-39-Resources/32-Entities/32.01-People",
-    "Index/30-39-Resources/34-Research_Logs/34-Research_Log_Template.md",
     "Index/30-39-Resources/33-Relations/33.01-Events",
-    "Index/00-09-System/05-CMOS_17.md",
-    "Index/00-09-System/06-BibTeX_Workflow.md",
     "Index/20-29-Areas/24-Datalog.md",
     "Index/20-29-Areas/23-Sources.md",
     "Index/20-29-Areas/22-Places.md",
