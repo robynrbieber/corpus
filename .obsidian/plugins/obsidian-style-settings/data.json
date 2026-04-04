@@ -1,0 +1,10 @@
+{
+  "anuppuccin-theme-settings-extended@@anp-theme-ext-light": true,
+  "anuppuccin-theme-settings-extended@@anp-theme-ext-amoled": false,
+  "anuppuccin-theme-settings-extended@@catppuccin-theme-extended": "ctp-sandy-beaches-light",
+  "anuppuccin-theme-settings@@anuppuccin-light-theme-accents": "none",
+  "anuppuccin-theme-settings@@anuppuccin-accent-toggle": false,
+  "baseline-style@@readable-spacing": true,
+  "baseline-style@@metadata-heading-off": true,
+  "baseline-style@@line-width": "1000px"
+}

@@ -1,0 +1,9 @@
+# Local macOS metadata
+.DS_Store
+
+# Local Obsidian sync state and plugin configs that may contain tokens
+.obsidian/github-sync-metadata.json
+.obsidian/github-sync.log
+.obsidian/plugins/github-gitless-sync/data.json
+.obsidian/plugins/github-sync-multi-platform/data.json
+.obsidian/plugins/obsidian42-brat/data.json

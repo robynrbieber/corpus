@@ -1,0 +1,26 @@
+---
+version: 
+status:
+  - captured
+  - reviewing
+  - thinking
+  - revising
+  - available
+description: Guide notes capture information about research methods or approaches step by step and throughly explain the process and give the questions and tools to meet the intended purpose.
+objective: 
+zettel:
+  - Guide
+discipline:
+  - discipline
+  - discipline
+category: 
+tags:
+  - Guide
+banner: 
+css-classes: guide-zettel
+---
+
+
+
+
+https://zettelkasten.de/posts/layers-of-evidence/

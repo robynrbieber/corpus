@@ -1,0 +1,244 @@
+{
+  "main": {
+    "id": "4c5bc4fc93396795",
+    "type": "split",
+    "children": [
+      {
+        "id": "e93aa6fd3c2ec8ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cc124d4f3ba7f5e8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "please push.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "please push"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ca74674ed02f316c",
+    "type": "split",
+    "children": [
+      {
+        "id": "bf4f99b4a0f3f562",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b337db83d65da30",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "593c6538df676b3a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ed1da28b87b503e9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 332.5
+  },
+  "right": {
+    "id": "71461860a4c148db",
+    "type": "split",
+    "children": [
+      {
+        "id": "6931c61709a04403",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a0a7450b83209d4e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Git Stuff.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Git Stuff"
+            }
+          },
+          {
+            "id": "bce8ad3bbfb592a2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Git Stuff.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Git Stuff"
+            }
+          },
+          {
+            "id": "d96eafb77b9d6e06",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "825193676092743b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "fb86559a43d939c0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Git Stuff.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Git Stuff"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "sqlseal:SQLSeal Explorer": false,
+      "obsidian-importer:Open Importer": false,
+      "nexus-ai-chat-importer:Nexus AI Chat Importer - Import new file": false,
+      "github-gitless-sync:Open sync conflicts view": false,
+      "github-gitless-sync:Sync with GitHub": false,
+      "templater-obsidian:Templater": false,
+      "obsidian42-brat:BRAT": false,
+      "github-sync-multi-platform:Obsidian-Github-Sync-Multi-Platform: Sync all notes": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "cc124d4f3ba7f5e8",
+  "lastOpenFiles": [
+    "please push.md",
+    "Index/00-09-System/03-Templates/image/TPL_BibTeX",
+    "Index/30-39-Resources/34-Research_Logs/34-Research_Log_Template.md",
+    "Index/30-39-Resources/34-BibTeX/README.md",
+    "Index/30-39-Resources/33-Relations/33.02-Sheets",
+    "Index/30-39-Resources/33-Relations/33.01-Events",
+    "Index/30-39-Resources/32-Entities/32.03-Objects",
+    "Index/30-39-Resources/32-Entities/32.02-Places",
+    "Index/30-39-Resources/32-Entities/32.01-People",
+    "Index/30-39-Resources/31-Evidence/31.03-Datasets",
+    "Index/30-39-Resources/31-Evidence/31.01-Documents",
+    "Index/30-39-Resources/31-Evidence/31.02-Images",
+    "Index/00-09-System/36-Vale/36-corpus_structure.vale.ini",
+    "Index/00-09-System/09-Registry/09.01-Counters.md",
+    "Index/00-09-System/06-Rules/06-datalog.md",
+    "Index/00-09-System/07-Scripts/07-BibTeX_Generator.md",
+    "Index/00-09-System/06-Rules/06-template_selection.md",
+    "Index/00-09-System/06-Rules/06-minter_and_registry.md",
+    "Index/00-09-System/06-Rules/06-corpus_workflow.md",
+    "Index/00-09-System/06-Rules/06-corpus_templates.md",
+    "Index/00-09-System/06-Rules/06-corpus_schema.md",
+    "Index/00-09-System/06-Rules/06-corpus_registry.md",
+    "Index/00-09-System/06-Rules/06-bibtex_workflow.md",
+    "Index/00-09-System/03-Templates/TPL_Place_CRM.md",
+    "Index/00-09-System/03-Templates/TPL_Person_CRM.md",
+    "Index/00-09-System/03-Templates/TPL_Evidence_General.md",
+    "Index/00-09-System/03-Templates/TPL_Event_CRM.md",
+    "Index/00-09-System/03-Templates/TPL_BibTeX.md",
+    "Index/00-09-System/03-Templates/03-Minter_Setup.md",
+    "Index/00-09-System/06-BibTeX_Workflow.md",
+    "Index/00-09-System/05-CMOS_17.md",
+    "Index/00-09-System/00-Start_Here.md",
+    "Index/20-29-Areas/24-Datalog.md",
+    "Index/20-29-Areas/23-Sources.md",
+    "Index/20-29-Areas/22-Places.md",
+    "Index/20-29-Areas/21-People.md",
+    "40-49-Archives/3 2.png",
+    "40-49-Archives/1.png",
+    "40-49-Archives/BC_SC_Google_Chrome_08.05.2024_004342.png",
+    "40-49-Archives/BC_SC_Google_Chrome_08.05.2024_004340.png",
+    "40-49-Archives/BC_SC_Google_Chrome_08.05.2024_004338.png",
+    "40-49-Archives/icons_notion_Meditation.png",
+    "40-49-Archives/icons_notion_Light_bulb_on 1.png",
+    "40-49-Archives/icons_notion_Thought_bubble.png",
+    "40-49-Archives/icons_notion_Light_bulb_on.png",
+    "40-49-Archives/Agent_mode_banner_Notion_Notion_brown.png"
+  ]
+}
