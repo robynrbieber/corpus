@@ -15,7 +15,7 @@ P107i_member_of: [[Sheet/Family_Group]]
 
 # Biography
 
-## 🧬 Life History (Auto-Generated)
+## Life History (Auto-Generated)
 
 ```sql
 SELECT

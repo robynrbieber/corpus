@@ -1,10 +1,8 @@
 ---
-# === IDENTITY ===
 uid: "{{date:YYYYMMDD}}-{{time:HHmm}}"
 bibtex_key: Key_UniqueName
-links_to_evidence: [[Evidence/Record_Name]]
-
-# === BIBTEX ENTRY ===
+links_to_evidence:
+  - - Evidence/Record_Name
 bibtex_type: "@unpublished"
 bibtex_title:
 bibtex_date:
